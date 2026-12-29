@@ -2,8 +2,8 @@
   "schema_version": 5,
   "scout": "MarketplaceScout",
   "area": "Tulsa, Oklahoma",
-  "updated_at": "2026-12-29T03:19:21.711152+00:00",
-  "scan_id": "20261229T030004Z",
+  "updated_at": "2026-12-29T15:07:59.711691+00:00",
+  "scan_id": "20261229T150005Z",
   "window_hours": 36,
   "category": "vhs_tapes",
   "listings": [
@@ -339,20 +339,6 @@
       "query": "horror VHS",
       "first_seen": "2026-12-29T03:18:03.421865+00:00",
       "last_seen": "2026-12-29T03:18:03.421865+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1848906763052209",
-      "title": "Just listed, Symphonic DVD/VCR Combo Player",
-      "price": "$40",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1848906763052209/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/981613877_2015140376559011_8239294684614249203_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1xXSUQDQs_AQ7kNvwH5TvJI&_nc_oc=AdpTouhud2DqHafTUjwD6e4lgz-HVvCjoNUZz7KEvGOIVAcJaz4uM8rErHKOAsJR5as&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=2fJjsjuH81YaEffgOOasNw&_nc_ss=7b3a8&oh=00_AQZBa6EN43I2XxaWzBapYGrnjtRngbhcDSZWo9mLfkf_UQ&oe=6B38FF40",
-      "query": "Disney VHS",
-      "first_seen": "2026-12-29T03:18:03.421865+00:00",
-      "last_seen": "2026-12-29T03:18:24.706532+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -1450,20 +1436,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "2222532661713262",
-      "title": "13 WWE DVD sets. Wrestle mania etc\u2026",
-      "price": "$5",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2222532661713262/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/981465617_1181116468173151_2958152284246355831_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wuPoVvJ8AH4Q7kNvwHcRl7v&_nc_oc=AdqGZpQCZZVpSrrDsUccKS_dv3BxKEv-lfP3zN8Ie_wlxawkgiDudXUUSuhBMcGb868&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=GSXRrdtWzTxAzOI26ySWTw&_nc_ss=7b3a8&oh=00_AQY3cQ_jt2oPMkSTswqXV6vJaEpUAKCFsehBrcnMfSqvkQ&oe=6B390F48",
-      "query": "VHS collection",
-      "first_seen": "2026-12-29T03:14:56.026679+00:00",
-      "last_seen": "2026-12-29T03:16:19.196986+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1524656806215578",
       "title": "Just listed, Gaming PC",
       "price": "$600",
@@ -1534,20 +1506,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "928358570323426",
-      "title": "Just listed, Vintage Microsoft Office 2007 CDs",
-      "price": "$60",
-      "location": "Broken Arrow, OK",
-      "url": "https://www.facebook.com/marketplace/item/928358570323426/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/989855046_2292538501294942_5882441695641838754_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=bQngU4UE0rkQ7kNvwF3hX2r&_nc_oc=Adp-ISKTyRH67Rz9wWB35AYnHO9QLvf4JiDdyaqYJvd2YmayKdxRfs1-iSeLYxm4Cnk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=H86b8tvVLa35nWcyCBnFjA&_nc_ss=7b3a8&oh=00_AQaCZryRAcC4Eu7L97ps7vFDEMYVNGv2Dd2XdIbitirNCw&oe=6B38F486",
-      "query": "video tapes",
-      "first_seen": "2026-12-29T03:14:35.551161+00:00",
-      "last_seen": "2026-12-29T03:16:39.666655+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1364957099053309",
       "title": "Tributaries A3 RCA cables",
       "price": "$50",
@@ -1585,48 +1543,6 @@
       "query": "90s VHS",
       "first_seen": "2026-12-29T03:10:51.661424+00:00",
       "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1515899970512444",
-      "title": "Just listed, Tormented Souls 2 (switch 2)",
-      "price": "$25",
-      "location": "Broken Arrow, OK",
-      "url": "https://www.facebook.com/marketplace/item/1515899970512444/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/982385121_1864014234858967_8337848476853685246_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=3yTK1BOgheAQ7kNvwH6Bbs3&_nc_oc=Adqo-o5eMOhLWtcuTZkeA9mWZvWU_vBJGkn7j5c2aDaJXYckf2fiB4LoBEd-tLVpMD4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=WqTAjySQ8Fz2yLmEkTP6mw&_nc_ss=7b3a8&oh=00_AQbg9TUQXc4EEq08R6gM74k3Tj2RDaZGU7hnjFtvIUy2yw&oe=6B38E28C",
-      "query": "VHS",
-      "first_seen": "2026-12-29T03:07:19.069857+00:00",
-      "last_seen": "2026-12-29T03:14:56.026679+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1730586121952780",
-      "title": "Just listed, Sanyo 24\" Flat Screen HDTV (2 HDMI + RCA/Gaming Inputs) \u2013",
-      "price": "$30",
-      "location": "OBO / Ready Today!, $30, Claremore, OK",
-      "url": "https://www.facebook.com/marketplace/item/1730586121952780/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/938213948_1057131063346040_5329726021877946210_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=0TbdoaETpuAQ7kNvwEJKEwv&_nc_oc=Adpm-T9UomhmvrH1M80_hB8-UblBSzIo_nUpomTvudHnoNXbQ22yev9Dek8KuGBmGHA&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=CWT16F6taG7yraV9mrr9QA&_nc_ss=7b3a8&oh=00_AQam7ebxvIc7FpXzAiLMe5ggZcTbCDFPJsNlSJWIcieBSg&oe=6B38E85F",
-      "query": "90s VHS",
-      "first_seen": "2026-12-29T03:04:34.050335+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1684511993165205",
-      "title": "Just listed, Vintage Atari 2600 \u2013 16 Games & Controllers",
-      "price": "$125",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1684511993165205/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/934798587_1063481380130080_5774853792995247969_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=bBrF1CLmFnQQ7kNvwEwojx5&_nc_oc=AdqSj-xGMsdTBs1-IxhJwF1gI2tNZavT2esFieq09edJNksgqeQSH1_79iv8ywTqrkQ&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=GKw0fO3WxxLMgx4OiilCPA&_nc_ss=7b3a8&oh=00_AQanyQuIyjRAkTGSeTuWsNkNuyzUkNlDTBURks2yqLyJYQ&oe=6B3900DA",
-      "query": "videotapes",
-      "first_seen": "2026-12-29T03:04:13.848291+00:00",
-      "last_seen": "2026-12-29T03:17:01.212884+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -1682,34 +1598,6 @@
       "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/981277595_2454577075079020_2499365391460824636_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=BhYAvDK6l0QQ7kNvwFJsCji&_nc_oc=AdqcIsrdFClxYuHi8fyUaM0MTNJxlWatGI9t3oNE14UnAxjrk_fNct135kMDaAjYNHU&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=WqTAjySQ8Fz2yLmEkTP6mw&_nc_ss=7b3a8&oh=00_AQbPreLn1fZqYIvTGMSmE6Lkci7uMu55monXK-oBCeJybw&oe=6B38ECE8",
       "query": "VHS",
       "first_seen": "2026-12-29T03:00:56.714965+00:00",
-      "last_seen": "2026-12-29T03:14:56.026679+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "3118812361797096",
-      "title": "Just listed, Dead of Winter: Warring Colonies Strategy Board Game - \ud83d\udd25 Out-of-print collectible",
-      "price": "$45",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/3118812361797096/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/981385142_1191223517251418_2641030465565506602_n.jpg?stp=c6.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=QnLfhMUHGy0Q7kNvwFa-SmX&_nc_oc=Adr11IOQQZ4F8oHlEGh0U7WM-eC9tsVPHr_K6G9PflaWs1pM-Y-0S9Ah_ZiKRQh6vuw&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=6QLxbTDilW4wQ4Vs4Bx7mw&_nc_ss=7b3a8&oh=00_AQb6LhRS1pi-wzWklPe6pkFYyeU0AaQK-jAprWxbQ022Tg&oe=6B38F5A7",
-      "query": "VHS collection",
-      "first_seen": "2026-12-29T03:00:56.714965+00:00",
-      "last_seen": "2026-12-29T03:16:19.196986+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1168936932178337",
-      "title": "Raspberry Pi 4B 16GB Rackmount Cluster",
-      "price": "$450",
-      "location": "Sapulpa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1168936932178337/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/984159491_1558249392862673_1515265022370356213_n.jpg?stp=c371.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=8WntMJtDR8wQ7kNvwG3s_lV&_nc_oc=AdqjxjsR0KEqUxgE3EKl_WAPJsGVrgNj6ICQb8Z1C4oXb6An5bp3pY947wNNEZYlhhA&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=WqTAjySQ8Fz2yLmEkTP6mw&_nc_ss=7b3a8&oh=00_AQZatNcS1gzCcKNIiy7fk9xIZMQVM7W4plM62Zf8wHgreg&oe=6B3904F8",
-      "query": "VHS",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
       "last_seen": "2026-12-29T03:14:56.026679+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
@@ -2215,48 +2103,6 @@
       "query": "movie lot",
       "first_seen": "2026-12-24T03:11:50.596991+00:00",
       "last_seen": "2026-12-29T03:17:42.467021+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1866526964583111",
-      "title": "Super Nintendo SNES",
-      "price": "$100",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1866526964583111/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/980249600_1619264486885413_2425217415193800997_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=vaLeZZ9yb-oQ7kNvwGua_I6&_nc_oc=AdpRpheCHuL5l5E6pVI9V5iO9C5_owb5BAkbetDUtihEWrKfZ6VVX2se7m1lbGQ3JcU&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=CWT16F6taG7yraV9mrr9QA&_nc_ss=7b3a8&oh=00_AQYramR4A8rQTHID5tc0AdbANqUMpLEcVv9_Dhe7ew-v0g&oe=6B38F613",
-      "query": "90s VHS",
-      "first_seen": "2026-12-24T03:03:51.586460+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "986318407425933",
-      "title": "Redragon White PC Speakers",
-      "price": "$12",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/986318407425933/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/921119537_1478835221058101_3497226777954015396_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1fAZk7bVMHMQ7kNvwE_AtnR&_nc_oc=AdqeKiFxM0KoQzloAYy1iJ1AVwAP6xwfXDQOtFGyFOpgghELw76t4qXe61YghLj1F70&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=4We5uga5cew4ZEbXPOv5pQ&_nc_ss=7b3a8&oh=00_AQYJQdemzYGH4Y2In3v2G-1MUaI3lJ9-UL7J4ol-RwXfbw&oe=6B3902C3",
-      "query": "VHS lot",
-      "first_seen": "2026-12-24T03:03:09.818103+00:00",
-      "last_seen": "2026-12-29T03:15:59.082790+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "2289030895000263",
-      "title": "Klipsch RB 100 speakers",
-      "price": "$100",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2289030895000263/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/938554378_2090179708333417_3481108001152541559_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=FfETrolbaw4Q7kNvwFTv0M4&_nc_oc=AdrI4WgpYkgGfSSCrSvYGRosGCj-Mr1jAF4uSvnh2Rko0SGkb-2ExHvqtMMIKPQJH14&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=dTKpGjA-khhVNwrwTBUVOg&_nc_ss=7b3a8&oh=00_AQYBpLiS08BOaDCA5IjQ751wqX3izhOZjES5xGdIU1cvlg&oe=6B38F6F5",
-      "query": "videotapes",
-      "first_seen": "2026-12-23T15:18:45.634006+00:00",
-      "last_seen": "2026-12-29T03:17:01.212884+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -3116,20 +2962,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1698805712259408",
-      "title": "RCA TC1217 17\" Black & White CRT Video Monitor \u2013 Vintage",
-      "price": "$100",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1698805712259408/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/939705826_1191798553267261_8919359597088548222_n.jpg?stp=c55.0.259.259a_dst-jpg_p370x247_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=HXGy9wcRCzEQ7kNvwERNi1l&_nc_oc=Adr1vCEA8ah12kzjH0SBikxAQIUJUoGuZv2JLaqRK-0r1atqDuxiCb0irNqVVN38Bls&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=tp9Wl5nSgwvLk0T6louxFQ&_nc_ss=7b3a8&oh=00_AQbvT6d_AXE7rW34CRXuouGxjZgjSyNSVR62-ymZjHtNFg&oe=6B38FE19",
-      "query": "80s VHS",
-      "first_seen": "2026-12-19T15:11:01.204638+00:00",
-      "last_seen": "2026-12-29T03:18:45.640016+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "2407185203369056",
       "title": "Metropolis Hollywood Gold Collectors Edition VHS Fast Ship!",
       "price": "$25",
@@ -3410,20 +3242,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1031042216711580",
-      "title": "Logitech Harmony 950",
-      "price": "$100",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1031042216711580/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/931979613_1656701715940610_5283078378606807895_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=W8QC86pfb3IQ7kNvwHMndRh&_nc_oc=AdpWfvlznXkbNGwjicwKrLVRXEg6gjKWgNnbVTjW-epkciSb42Ll2K4fbJDmE0itZ6Y&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=GvtZ8ObbLKc0qB-SmuVDbg&_nc_ss=7b3a8&oh=00_AQZDWeGqWkL5PeYO3QyjVMipmNIpxNRvFq7T2fEHIaNegQ&oe=6B38FF80",
-      "query": "VHS",
-      "first_seen": "2026-12-16T03:02:30.333150+00:00",
-      "last_seen": "2026-12-29T03:14:56.026679+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "3572640386247442",
       "title": "Panasonic AG-DVX100B Camcorder - PERFECT Condition ****ONLY 194 HOURS!!****",
       "price": "$450",
@@ -3433,20 +3251,6 @@
       "query": "90s VHS",
       "first_seen": "2026-12-16T03:02:09.880598+00:00",
       "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1194902736548438",
-      "title": "The Spiderwick Chronicles",
-      "price": "$10",
-      "location": "Sapulpa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1194902736548438/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/932228142_1921292392650020_3878827503394966646_n.jpg?stp=c0.152.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=7EmK9Kdqd0UQ7kNvwF_4fH3&_nc_oc=Ado9NeSm3th8OmTdkjKNpZTB-N3wSeNUFynPzyBK0Ea6eplUJQJ4MaWX--91SFAqkMY&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=FVq_9Fsw-qz72y3Lwsf8ew&_nc_ss=7b3a8&oh=00_AQbq6b9_-m7MYqrZy1wjq2H64sUY712Xf8AeYZAGBJmQgg&oe=6B390B20",
-      "query": "horror VHS",
-      "first_seen": "2026-12-16T03:01:48.367167+00:00",
-      "last_seen": "2026-12-29T03:18:03.421865+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -3914,20 +3718,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1698599518319269",
-      "title": "Octopath Traveler II with steel case",
-      "price": "$60",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1698599518319269/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/933348441_2045726050117589_2833684417028064224_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=CbUPa9H_ywAQ7kNvwECWKAX&_nc_oc=AdriFhXO89y7WunxZ2oY3pKnezPLdAq649jKGt-7UVFMleVnUAwoBO05J9t5rrnaF4A&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=dQWNNvZGiXVpdbLoGTVyUg&_nc_ss=7b3a8&oh=00_AQaCNF_jEpeyx7qJbQTWVKUSBSTqcjOeF-IAnv5uq9BpUg&oe=6B3911AC",
-      "query": "videotapes",
-      "first_seen": "2026-12-08T03:00:25.082041+00:00",
-      "last_seen": "2026-12-29T03:17:01.212884+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1142615191818009",
       "title": "Vintage Panasonic Camcorder",
       "price": "$20",
@@ -4010,20 +3800,6 @@
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
-    },
-    {
-      "listing_id": "1910347410382120",
-      "title": "TESTED Hudson Soft Milon's Secret Castle NES Game Cartridge Fast Ship!",
-      "price": "$10",
-      "location": "Ships to you",
-      "url": "https://www.facebook.com/marketplace/item/1910347410382120/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t45.5328-4/940771336_1468915458238580_3020742973637974936_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=247b10&_nc_ohc=hXGZAI6GMSgQ7kNvwF8u4G1&_nc_oc=AdpS501afl8nYgHYsFj5ILTH6ufJjnXk2jI6U_4X7PSYYLjxvKjViQfot5frurCGKfM&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=CWT16F6taG7yraV9mrr9QA&_nc_ss=7b3a8&oh=00_AQbujrSM6i7nZbEIcVqVtqLwHj4q8SnaLyhp9uX9pVahxg&oe=6B38FC42",
-      "query": "90s VHS",
-      "first_seen": "2026-12-07T15:00:46.393615+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "$14",
-      "price_changed_at": "2026-12-23T15:03:10.525408+00:00"
     },
     {
       "listing_id": "1180754538041708",
@@ -4180,20 +3956,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1148371014348959",
-      "title": "Vintage computers/old unwanted",
-      "price": "$0",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1148371014348959/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/928559273_4592192201046401_6459353889800357324_n.jpg?stp=c56.0.258.258a_dst-jpg_p370x247_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=9MTg2dKd3roQ7kNvwGBSVLc&_nc_oc=AdoGbmQIQ4TufIoUBjdXH7mlbwhUM0-Xfvpi3La0ZLrjUl4ppMcTgLq5nvxoOxCvVtU&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=VUyW1Dx3EGWbFsZm9iMAmQ&_nc_ss=7b3a8&oh=00_AQb56UylQoy3GEWo16buGoMZYsUDnNiIFlgsWlmHlp886g&oe=6B390565",
-      "query": "video tapes",
-      "first_seen": "2026-12-04T03:13:27.841583+00:00",
-      "last_seen": "2026-12-29T03:16:39.666655+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "2308654450085262",
       "title": "Gone with the Wind 70th Anniversary Limited Edition Blu-ray Box Set",
       "price": "$30",
@@ -4334,34 +4096,6 @@
       "price_changed_at": "2026-12-23T03:14:29.866757+00:00"
     },
     {
-      "listing_id": "1798937894532498",
-      "title": "DVD Playstation Sony remote control",
-      "price": "$15",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1798937894532498/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935043992_4568586436793413_4563235607389438961_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=wKmPxuRk15MQ7kNvwGCnyYR&_nc_oc=AdqykeqPKL-bsI92xcE4W6x3ZbONANG_1XEOxT9nk_yunXZsGSLo8UBWYzEfZ3fhnjY&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=95JSuPFpuc5wCJ5EsmFPqg&_nc_ss=7b3a8&oh=00_AQbz93vgDhMYD8KWWG-VevoFzsZIJn_5JI_q-LZfTEd0UA&oe=6B390B14",
-      "query": "VHS movies",
-      "first_seen": "2026-12-02T03:41:03.381014+00:00",
-      "last_seen": "2026-12-29T03:15:37.262088+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "$80",
-      "price_changed_at": "2026-12-19T15:04:11.294313+00:00"
-    },
-    {
-      "listing_id": "2225957107984520",
-      "title": "An American Tail (Fival) vhs movie",
-      "price": "$5",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2225957107984520/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/936388610_1703138021442829_4942792924364036582_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=K9yGZzRu1iMQ7kNvwEX_nW-&_nc_oc=AdrY9hlFvKCfmCfaXY6dcO8D-kfeFaICL_xTgDbSr5ibqeHRN7Vfd_1DN3BgT0ohZEM&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=b7kQumYUyGMiUw-QuFtb4g&_nc_ss=7b3a8&oh=00_AQbAxR8569PKIM9hq7bEL0DPvggLDbKxi6y_zXfhk8BpQw&oe=6B3912A7",
-      "query": "VHS movies",
-      "first_seen": "2026-12-02T03:35:37.430478+00:00",
-      "last_seen": "2026-12-29T03:15:37.262088+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1454118546875474",
       "title": "Toys - Games - Music - Movies - Books",
       "price": "$5",
@@ -4446,20 +4180,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1065640902764799",
-      "title": "VIRTUAL SALE 5",
-      "price": "$1",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1065640902764799/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/825281583_1605082197931595_4164223267288954620_n.jpg?stp=c0.1.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=4dxzGFWHyMYQ7kNvwFwwvMw&_nc_oc=AdpdnIkGqiBSBmacVrkwsA-f840Xg6w-VXEIRtkko0D1TL4N4yXVMkwDeeer2tHkufY&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=sPeLJwOuoweBxikNa0UPSw&_nc_ss=7b3a8&oh=00_AQbCX-Q6wCqjLiEQJxda5Mx_sIbbk6Yf1HDdivQafI8XFQ&oe=6B38F7DE",
-      "query": "horror VHS",
-      "first_seen": "2026-11-26T03:01:47.304523+00:00",
-      "last_seen": "2026-12-29T03:18:03.421865+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1806153570633887",
       "title": "ISO old box/crt tv",
       "price": "$1,234",
@@ -4500,20 +4220,6 @@
       "category": "vhs_tapes",
       "previous_price": "$15",
       "price_changed_at": "2026-12-29T03:14:56.026679+00:00"
-    },
-    {
-      "listing_id": "1161407733002785",
-      "title": "Resident Evil Directors Cut Black Label Single Disc variant - Rare",
-      "price": "$200",
-      "location": "Ships to you",
-      "url": "https://www.facebook.com/marketplace/item/1161407733002785/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/916364216_1898469171506631_8522058635244607270_n.jpg?stp=c8.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=WTXE6INaGL0Q7kNvwF9zDvd&_nc_oc=AdolJZgh8JftVb5JhE0FzIXZVGOIoTE6qnFZLzJbxEPAFaNZ3XCAI4vV2bJTkNaRW0o&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=lwJYnCW5eNa9r20DemiI3w&_nc_ss=7b3a8&oh=00_AQYKcGlqwuYB77jgsw_HN1MxPZ2ja9Octk6QizQdYwKLRA&oe=6B38DDD3",
-      "query": "movie lot",
-      "first_seen": "2026-11-23T15:02:22.380550+00:00",
-      "last_seen": "2026-12-29T03:17:42.467021+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "$250",
-      "price_changed_at": "2026-12-07T15:02:51.078385+00:00"
     },
     {
       "listing_id": "29157779303841397",
@@ -4612,20 +4318,6 @@
       "category": "vhs_tapes",
       "previous_price": "$20",
       "price_changed_at": "2026-11-29T03:23:47.085491+00:00"
-    },
-    {
-      "listing_id": "1705099231170494",
-      "title": "Scooby Doo and Tom and Jerry lot \ufffc",
-      "price": "$15",
-      "location": "Broken Arrow, OK",
-      "url": "https://www.facebook.com/marketplace/item/1705099231170494/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/912821156_1124071087078511_1620537786383681482_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=30OOJYeZ0f8Q7kNvwGaThXz&_nc_oc=AdolBQc_HSUubbh0vq9FDqgPQTv_Swdocinq-GSqMBpxImbMHsz1PkEOs8NTmgbAwqA&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=95JSuPFpuc5wCJ5EsmFPqg&_nc_ss=7b3a8&oh=00_AQbmHPlt1bhUUq2UJ4fDWOzWlJgeEZgtyhYMSy94rWPPLg&oe=6B390501",
-      "query": "VHS movies",
-      "first_seen": "2026-11-19T15:03:24.059904+00:00",
-      "last_seen": "2026-12-29T03:15:37.262088+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "$20",
-      "price_changed_at": "2026-11-29T03:05:21.085935+00:00"
     },
     {
       "listing_id": "1740977353642350",
@@ -4850,20 +4542,6 @@
       "category": "vhs_tapes",
       "previous_price": "$20",
       "price_changed_at": "2026-12-12T03:26:40.690792+00:00"
-    },
-    {
-      "listing_id": "1415625617437451",
-      "title": "Vintage Monsters And Heroes No.7 May 1970 The Mummy / The Green Hornet",
-      "price": "$40",
-      "location": "Glenpool, OK",
-      "url": "https://www.facebook.com/marketplace/item/1415625617437451/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/848935288_1129557732868400_4343684412817086059_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=gFFc-NbpIAwQ7kNvwEk-mYT&_nc_oc=AdrnPL0GM4xV8v9PRUzCG1LdYN6_eoukVuus4ej4OKn2sKPmQ3DnpWBZX7ChJTyrhI8&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=oS2C6XlTCKDqBOFm55Gtow&_nc_ss=7b3a8&oh=00_AQYDc7W7VPF7fdcKtjHcSKo2soVYv3WkJHvjpJRLj_iUAQ&oe=6B38DFC4",
-      "query": "old movies",
-      "first_seen": "2026-11-12T03:18:23.218848+00:00",
-      "last_seen": "2026-12-29T03:17:21.936764+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
     },
     {
       "listing_id": "1133255879172877",
@@ -5300,20 +4978,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "4282808548676584",
-      "title": "Deathmoon Betamax Tape VCL Communications",
-      "price": "$140",
-      "location": "Ships to you",
-      "url": "https://www.facebook.com/marketplace/item/4282808548676584/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/836211554_1641450577687094_4373690861256342036_n.jpg?stp=c0.0.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=LJoSGloVA2YQ7kNvwEVCmSp&_nc_oc=AdpOSahj2rNA6S3rOUl5s0yDvEiD4rqz-NUmLjvZHB1l0LYFp8MTM-Dy2xFNeHkFER8&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=r88e_Y0p3aQ6ijnVYjwXAg&_nc_ss=7b3a8&oh=00_AQZKJJ2h_68Wz8y3DFiz8VzPijL4oz0Xou08EVvuNfSllg&oe=6B38F034",
-      "query": "90s VHS",
-      "first_seen": "2026-10-31T02:16:45.720951+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "$150",
-      "price_changed_at": "2026-12-21T15:15:20.968533+00:00"
-    },
-    {
       "listing_id": "1637456184600549",
       "title": "Barney Waiting For Santa VHS (Sealed) New",
       "price": "$50",
@@ -5337,20 +5001,6 @@
       "query": "movie lot",
       "first_seen": "2026-10-29T02:18:06.157368+00:00",
       "last_seen": "2026-12-29T03:17:42.467021+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1168658345592327",
-      "title": "Video Games",
-      "price": "$7",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1168658345592327/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/868246248_1127083916471812_5839903393785468037_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=eTDSvPXxjJcQ7kNvwFipmLT&_nc_oc=Adro-o7bYMXjaiCtFOTjXLGg_AZEUn_rrNkbky7I4ltzSAEFx2iuqLCEJl5vRiWz1_s&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=GKw0fO3WxxLMgx4OiilCPA&_nc_ss=7b3a8&oh=00_AQZRy14l-YAIQY9yhUY9lMxR7C-VR2BolPjoYf4lkOheFQ&oe=6B38EDEE",
-      "query": "videotapes",
-      "first_seen": "2026-10-29T02:14:56.720332+00:00",
-      "last_seen": "2026-12-29T03:17:01.212884+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -5410,20 +5060,6 @@
       "category": "vhs_tapes",
       "previous_price": "$75",
       "price_changed_at": "2026-12-07T15:13:29.244571+00:00"
-    },
-    {
-      "listing_id": "1655910049513382",
-      "title": "Combo DVD Recorder / VCR",
-      "price": "$150",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1655910049513382/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/859206302_1493985805892035_3979354479905394319_n.jpg?stp=c194.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=PQDLWTqKJ5MQ7kNvwE9jsKl&_nc_oc=AdrgyK-m2NJn7l55Z3zpnqVgYKhII2xo1KHXYzYkMyQp5fKKDLAJnA35fULMgwuzRMg&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=sapesiP6b5GOzCH9QJOLoA&_nc_ss=7b3a8&oh=00_AQYyt6i9_sjdkzklita1AQnjE9FcleC_mB95jCPTdm08gw&oe=6B3901E0",
-      "query": "VHS collection",
-      "first_seen": "2026-10-27T02:03:53.189859+00:00",
-      "last_seen": "2026-12-29T03:16:19.196986+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
     },
     {
       "listing_id": "1836199130744170",
@@ -5692,20 +5328,6 @@
       "price_changed_at": "2026-10-24T02:10:24.152718+00:00"
     },
     {
-      "listing_id": "1061146882966483",
-      "title": "Star Wars Kenner Vintage Collection Vinyl Collector's Case",
-      "price": "$20",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1061146882966483/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/783673653_1624226965970640_1785880800639782838_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=M_p4hrJzToAQ7kNvwHQOnaN&_nc_oc=AdqVObx_2h9SQoG1fvlLZG-AmYYeg-TMnYvQ51e7XplidYwt0i1tr53iqtzZEm1wsRI&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=6QLxbTDilW4wQ4Vs4Bx7mw&_nc_ss=7b3a8&oh=00_AQZyW1X4RDAxeoSNJO4K_rJQ5ajpood1XE2tnWdzKOKLiQ&oe=6B38F900",
-      "query": "VHS collection",
-      "first_seen": "2026-10-10T02:06:00.255094+00:00",
-      "last_seen": "2026-12-29T03:16:19.196986+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1128118649723578",
       "title": "Panasonic CT-2764A 27\" Color CRT Television w/ Remote",
       "price": "$180",
@@ -5953,20 +5575,6 @@
       "query": "horror VHS",
       "first_seen": "2026-10-06T02:10:33.459596+00:00",
       "last_seen": "2026-12-29T03:18:03.421865+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "3134858200041758",
-      "title": "Performance  SNES cartridge carrying case",
-      "price": "$38",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/3134858200041758/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/778401400_1272454548235718_4145212728668021006_n.jpg?stp=c0.42.261.261a_dst-jpg_p261x260_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=sVX8aXeywscQ7kNvwGjZL5A&_nc_oc=Adro2ymXcDjPamqgOKHouu0gO0YDMkraqXYoL512GTzLTCdhRO--0G75ROWFMzACnK0&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=CWT16F6taG7yraV9mrr9QA&_nc_ss=7b3a8&oh=00_AQYcDGDzZeaixPd13YF-BQX8HOCtOkUZkWvyDL_m9HgCRg&oe=6B38EF85",
-      "query": "90s VHS",
-      "first_seen": "2026-10-05T20:13:44.053490+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
@@ -6294,20 +5902,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "2016717000498449",
-      "title": "$10 Vintage Playboy",
-      "price": "$10",
-      "location": "Sand Springs, OK",
-      "url": "https://www.facebook.com/marketplace/item/2016717000498449/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/778985954_1085739047300741_6979250476706712631_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=GVrfjmIkluEQ7kNvwGaSdj6&_nc_oc=Adq7VKS3u_1AxXlxqqVThqXK9mSvO4ptDgCsQQeRQgdIAAYTd28pTRa2fuwMo1IE0gA&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=tp9Wl5nSgwvLk0T6louxFQ&_nc_ss=7b3a8&oh=00_AQb4Atm-A6VovEVHfhm7nhG8ZMjRr_wpdHDukUeRnVirsQ&oe=6B38F0B2",
-      "query": "80s VHS",
-      "first_seen": "2026-10-02T02:02:09.715610+00:00",
-      "last_seen": "2026-12-29T03:18:45.640016+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "4348486418737597",
       "title": "DISNEY Aladdin Black Diamond VHS 1st Run 1993 #1662 ORIGINAL W/ INSERTS!",
       "price": "$600",
@@ -6504,20 +6098,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1404732995114456",
-      "title": "~50\" Magnavox TV",
-      "price": "$50",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1404732995114456/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/808398887_1804799880701041_7374759673409678582_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=kIaaChaunk8Q7kNvwGHSVUf&_nc_oc=Adrkw3alPGPWENt6ahMKPxYk_SAnMgptd4u1os2juh6wS1DMWt32KjORkudotLNKUh0&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=CWT16F6taG7yraV9mrr9QA&_nc_ss=7b3a8&oh=00_AQY2s_8id3jZC2fBo2vMM8FIAXWxP2gAIDhfb0X8mz5P4A&oe=6B38E256",
-      "query": "90s VHS",
-      "first_seen": "2026-10-01T20:06:49.940416+00:00",
-      "last_seen": "2026-12-29T03:19:06.634557+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1397976872450948",
       "title": "Wheels of Fire - VHS - 1985 - Vestron - Gary Watkins - Laura Banks",
       "price": "$25",
@@ -6625,34 +6205,6 @@
       "query": "video tapes",
       "first_seen": "2026-10-01T19:56:00.557543+00:00",
       "last_seen": "2026-12-29T03:16:39.666655+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "898206716445788",
-      "title": "Paper Mario N64 CIB",
-      "price": "$225",
-      "location": "Broken Arrow, OK",
-      "url": "https://www.facebook.com/marketplace/item/898206716445788/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/795946786_1591358349387409_7012182675617337967_n.jpg?stp=c0.6.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=NQ0On8pAiHgQ7kNvwF04zY8&_nc_oc=AdqbouWvHAQk94YUWNa5JN07ozyiIGe6osXHzP7jr2cRRT7qj9pxyqpnqQbVF0owDUs&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=j83QgNkawH6fo6OC9fQzAg&_nc_ss=7b3a8&oh=00_AQYRO0EPMTWL2gszKTx2YWNXBSL2W2FhgepzyZvFc7oLIg&oe=6B38E131",
-      "query": "80s VHS",
-      "first_seen": "2026-10-01T19:54:23.214497+00:00",
-      "last_seen": "2026-12-29T03:18:45.640016+00:00",
-      "category": "vhs_tapes",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1579297886665480",
-      "title": "Video Games, Movies, VHS and more",
-      "price": "$123",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1579297886665480/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/975624186_1182461627476194_8929520954842274398_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Po9Tf0z8J_AQ7kNvwG_G1M_&_nc_oc=AdqUdOD74ZnKVHhyjpSeLS_q_pvP0ZwVuA8BTXtVmgl6lwHfkiaxJ6JMYMSxw5nkgxM&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=FVq_9Fsw-qz72y3Lwsf8ew&_nc_ss=7b3a8&oh=00_AQZDYKzN-xv_ayDa3Ks4YDw5wc6jcCp5R3vRLfthEzjwbQ&oe=6B39028F",
-      "query": "horror VHS",
-      "first_seen": "2026-10-01T19:52:47.297630+00:00",
-      "last_seen": "2026-12-29T03:18:03.421865+00:00",
       "category": "vhs_tapes",
       "previous_price": "",
       "price_changed_at": ""
