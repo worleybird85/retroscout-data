@@ -2,8 +2,8 @@
   "schema_version": 5,
   "scout": "MarketplaceScout",
   "area": "Tulsa, Oklahoma",
-  "updated_at": "2026-12-29T03:19:15.393194+00:00",
-  "scan_id": "20261229T030004Z",
+  "updated_at": "2026-12-29T15:07:52.431831+00:00",
+  "scan_id": "20261229T150005Z",
   "window_hours": 36,
   "category": "crt_tvs",
   "listings": [
@@ -1324,20 +1324,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1899282711225488",
-      "title": "Logitech X-540 5.1 Surround Sound Speaker System",
-      "price": "$75",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1899282711225488/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/931883306_1863992177970427_252899248643593_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=3EtTiKkoD-oQ7kNvwFbSyK8&_nc_oc=AdpUHjgbkwvqarPJg8Q96QAl0G-ME2nToQfpu0MBNQEEt_7yizztNl3h4S6KjasQltQ&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=L4O2a3PZlMwWFooU1w_Qvg&_nc_ss=7b3a8&oh=00_AQYZquNLQo5yKAAwPEiXcQbzvqkoNqgDXS-OSobPf6xLtQ&oe=6B391248",
-      "query": "Toshiba TV",
-      "first_seen": "2026-12-29T03:04:54.404668+00:00",
-      "last_seen": "2026-12-29T03:13:34.793577+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "2223766825227770",
       "title": "2 APC Back-UPS RS 1200 Battery Backups \u2013 Untested, Probably Need Batteries",
       "price": "$50",
@@ -1361,20 +1347,6 @@
       "query": "Magnavox TV",
       "first_seen": "2026-12-29T03:04:13.848291+00:00",
       "last_seen": "2026-12-29T03:14:15.185505+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1642694543814923",
-      "title": "Microsoft Xbox 360 Console for repair no ring",
-      "price": "$45",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1642694543814923/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/968193589_2224989435053830_6672857920438803413_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=A9fuNjJXGbwQ7kNvwHTpk28&_nc_oc=AdpLSiB2U-1OiRuD3KPTiX_yY-P7fK2s_3vXVfILEKtMO1WzIc60-eMVXJezNozmlsQ&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=iCzBff9rOqSBPJLVRx_-Sg&_nc_ss=7b3a8&oh=00_AQYZC17r4f1Lsx22xycPD6U-O5T7q5h2DImHKiMFlsp_tQ&oe=6B38DBDE",
-      "query": "tube TV",
-      "first_seen": "2026-12-29T03:04:13.848291+00:00",
-      "last_seen": "2026-12-29T03:09:50.001446+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -1562,20 +1534,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1567517528542453",
-      "title": "Just listed, Klipsch Reference On-Ear Headphones \u2014 Wired, with Case",
-      "price": "$60",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1567517528542453/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/929517559_2112184455964357_7131836660177737484_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=fnSaTq571msQ7kNvwG9Zl61&_nc_oc=Adr6ugs2u8OSkKPQRrGkuG0e0KiEiZ1nQz2xbKTT4zOkbTV-ARSOTHvj9ch9PDuXkmQ&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=SlAk4ks-YwAdFuCToVDoMg&_nc_ss=7b3a8&oh=00_AQaXFAqVLzaZoMzpzjlzP2CHHdW6tzPvNxYZLv6LC1HDUg&oe=6B3902AC",
-      "query": "RCA TV",
-      "first_seen": "2026-12-29T03:01:50.116227+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "933918739278412",
       "title": "Lian-Li Hydroshift II LCD-S 360N",
       "price": "$125",
@@ -1599,20 +1557,6 @@
       "query": "Toshiba TV",
       "first_seen": "2026-12-29T03:01:22.708337+00:00",
       "last_seen": "2026-12-29T03:13:34.793577+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1620093236526477",
-      "title": "HDMI Switcher",
-      "price": "$5",
-      "location": "Sand Springs, OK",
-      "url": "https://www.facebook.com/marketplace/item/1620093236526477/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/888089557_1655723296052744_1592250673043617634_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=98jhwfEeiVMQ7kNvwGk4kjv&_nc_oc=AdpNJjmyWqLO2MyXC22JxG0irFx_cQ3aOi31GJxvNfe-WxVW8zmSKjaodlDs9ypZvhQ&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=XMyGH--ju3lJ-LZywGTmOQ&_nc_ss=7b3a8&oh=00_AQY-W0EiUYuHEUyPbbz6AWAih2t4vFkMTuNYuan7RkDNVw&oe=6B390979",
-      "query": "retro TV",
-      "first_seen": "2026-12-29T03:01:22.708337+00:00",
-      "last_seen": "2026-12-29T03:11:32.979837+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -1683,76 +1627,6 @@
       "query": "Panasonic TV",
       "first_seen": "2026-12-29T03:00:34.508211+00:00",
       "last_seen": "2026-12-29T03:13:14.277150+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1150553661185122",
-      "title": "Corsair RM750e",
-      "price": "$50",
-      "location": "Collinsville, OK",
-      "url": "https://www.facebook.com/marketplace/item/1150553661185122/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/982237268_2677287202708431_5715846575557570784_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=MKRnQN3MaJcQ7kNvwEZZWm6&_nc_oc=AdrICpYW6Gts_z1sKah30Uru6k-B3CqQQhmp5LgdwiEQJFZrbdL2NCoCfALvTnZaJU4&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=L4O2a3PZlMwWFooU1w_Qvg&_nc_ss=7b3a8&oh=00_AQaIl5uIbLY7IGcqdBQPPUSty4XnxU_LVSso1Ln-Eg933A&oe=6B38DF94",
-      "query": "Toshiba TV",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
-      "last_seen": "2026-12-29T03:13:34.793577+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "2561982364266483",
-      "title": "SanDisk 512GB Micro SD Card",
-      "price": "$65",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2561982364266483/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/840850378_1116206467547088_9116283488493836694_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=lshVUtcauSUQ7kNvwGWWYeN&_nc_oc=AdpabB76NLSkHNWSHV-PRFS7Svc19ML4w7gh7M2zM-XTZYpaSmLoVD77jWXQKEZKuHI&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=sQRZha2hu2USKAuefEKtIg&_nc_ss=7b3a8&oh=00_AQaVBNtssU4P9kZGjz4PsWJY4S7801ZSFPZCVKwaESCgDw&oe=6B38EB75",
-      "query": "Panasonic TV",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
-      "last_seen": "2026-12-29T03:13:14.277150+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "2683294422125247",
-      "title": "Thunderbolt II Docking station",
-      "price": "$25",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2683294422125247/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/834419189_1092440856914059_735342689528208769_n.jpg?stp=c151.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=odl5Ob1ULRUQ7kNvwEBmzH5&_nc_oc=Adry5h6j_jFigCtn97rUnU5LorlsvUB_mBwBdZHFzjXIiuHbbReqpum599hp2dTCLlU&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=_1TjBJh-XOpbwe4ZDI_23w&_nc_ss=7b3a8&oh=00_AQaHJxRh1AZg1U71BN6H6ABvC3HTzYf2hhY44HQyFk6ZDQ&oe=6B38F016",
-      "query": "RCA TV",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "29524418033886240",
-      "title": "Toshiba 2tb external hard drive",
-      "price": "$130",
-      "location": "Sapulpa, OK",
-      "url": "https://www.facebook.com/marketplace/item/29524418033886240/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/981861910_3065383680492122_2428031918868735719_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=1lZncR5PIYIQ7kNvwElfOJJ&_nc_oc=Adoyw6xziGYkrRY7u6L8Y47JvYT_GEWsROBFsLokDLgcs9RK0jdSfhkVxJurW8QzM-A&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=VPLxhZb97rXHhbdyQyuypA&_nc_ss=7b3a8&oh=00_AQY-r0OBdGsgT5KTbXSLzH0H_S1vmWxZkxTJkaWOyFKAjA&oe=6B390E2A",
-      "query": "television",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
-      "last_seen": "2026-12-29T03:12:13.413414+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1569439864993683",
-      "title": "Just listed, ADATA 4GB USB Flash Drive Blue",
-      "price": "$5",
-      "location": "Broken Arrow, OK",
-      "url": "https://www.facebook.com/marketplace/item/1569439864993683/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/939767109_1225637023368924_6493320460492622052_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=ag1RkWbHP8AQ7kNvwHtN3_6&_nc_oc=AdrCRDHujBxmmMf148LT5XsNn4lG9bRZl_Fvyk8f1jyzmrM7k-uDP_zEj5qrr3CDwlg&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=BEkamyO1mc86Ykn9hh9Ypg&_nc_ss=7b3a8&oh=00_AQbN9wMS0eZCvV7MD0coy-T00HJr9kWDGS_f3D4amzhELg&oe=6B38F98D",
-      "query": "old TV",
-      "first_seen": "2026-12-29T03:00:34.508211+00:00",
-      "last_seen": "2026-12-29T03:10:10.351093+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -1952,20 +1826,6 @@
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
-    },
-    {
-      "listing_id": "2659921191097174",
-      "title": "Modded PS4 W Custom Controller",
-      "price": "$260",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2659921191097174/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938250660_922375904266974_389228843840961256_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=JOjd9aOIIhcQ7kNvwF0XbL5&_nc_oc=Adq1sNQelxND0TdcAZePZ3IcdBXz6MPV8YHAh4vrog9HZVDtyHrnanQ42yJ9EP0wTjk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=QP9R9snN5ZEeRjeE-gX-aA&_nc_ss=7b3a8&oh=00_AQbpob1rRPdAommu54DPnXf7ycwEZgN9Xqo61ap7p6TcGA&oe=6B38DD27",
-      "query": "television",
-      "first_seen": "2026-12-27T03:03:32.416025+00:00",
-      "last_seen": "2026-12-29T03:12:13.413414+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$350",
-      "price_changed_at": "2026-12-29T03:01:50.116227+00:00"
     },
     {
       "listing_id": "29724011213903142",
@@ -2276,20 +2136,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1378181237671857",
-      "title": "Sony PlayStation Pulse Explore Wireless Earbuds",
-      "price": "$165",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1378181237671857/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/932419422_1192253603274283_687094036028440388_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=SltgG4pK7dEQ7kNvwFnO0Te&_nc_oc=AdrAyY9zCzSrueZv9F6F1diPchApTb2Sb10bYEbfU39dOKws2hpN1hxWMkuw0C712ZA&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=vO_blgUB0nJp-Lr9j0EZCQ&_nc_ss=7b3a8&oh=00_AQaGOjDm9WI-AUiqmxmTOZYoNuZ15etiZcGOrnATP5ijjQ&oe=6B390B9D",
-      "query": "television",
-      "first_seen": "2026-12-26T15:04:18.065844+00:00",
-      "last_seen": "2026-12-29T03:12:13.413414+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$185",
-      "price_changed_at": "2026-12-29T03:12:13.413414+00:00"
-    },
-    {
       "listing_id": "1494769599265463",
       "title": "Hauppauge HD PVR 1212 Video Capture Recorder",
       "price": "$35",
@@ -2341,20 +2187,6 @@
       "query": "old television",
       "first_seen": "2026-12-24T03:10:04.817161+00:00",
       "last_seen": "2026-12-29T03:10:30.636299+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1175883144830389",
-      "title": "Indoor digital TV antenna",
-      "price": "$10",
-      "location": "Bixby, OK",
-      "url": "https://www.facebook.com/marketplace/item/1175883144830389/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/939721984_2182803998996047_848939994310629257_n.jpg?stp=c0.151.261.261a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=FCgSxRaQfSsQ7kNvwGSo3Qz&_nc_oc=AdrGSiTrA8JedIF1NI1brbEYmbLoo-FS1_W10j-pXujixuETmXSIUIMcFHGQCNxZODA&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=QYLdHG6d2veVGg2redlLmw&_nc_ss=7b3a8&oh=00_AQY0nKeJR7eNfX20ByHJP11KeDrH5kHMxFtpQxEbocsayw&oe=6B390CE6",
-      "query": "Toshiba TV",
-      "first_seen": "2026-12-24T03:09:03.178014+00:00",
-      "last_seen": "2026-12-29T03:13:34.793577+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -2570,20 +2402,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1357521390164631",
-      "title": "Vintage 1999 Sharp 20\u201d CRT Color TV w/ Remote \u2013 Retro Gaming \u2013 Works Great!",
-      "price": "$125",
-      "location": "Bartlesville, OK",
-      "url": "https://www.facebook.com/marketplace/item/1357521390164631/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/966691854_1852371069301880_8273343504224571881_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=F5Hi9UtPNeMQ7kNvwHjAplW&_nc_oc=AdpjCdCsd4eZyxYfbA8Gk4zFV8vmZineGeWKiqBHNxJvZloyFBuwX6exnOHMi1Ftb7g&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=_HwCxp199PrfIxCSltWhUQ&_nc_ss=7b3a8&oh=00_AQb-zsOXwGYWl79zoufLDuohJTD_l0NLtcOXcRbLFcsSLA&oe=6B391102",
-      "query": "JVC TV",
-      "first_seen": "2026-12-23T03:04:29.812947+00:00",
-      "last_seen": "2026-12-29T03:13:54.922460+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1200985835786970",
       "title": "TeleVideo TVI-920 Vintage CRT Computer Terminal \u2013 1982 Era \u2013 ASCII Serial Terminal",
       "price": "$100",
@@ -2719,20 +2537,6 @@
       "query": "RCA TV",
       "first_seen": "2026-12-22T15:05:19.719811+00:00",
       "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1698913008573382",
-      "title": "Kenwood CD-404 5 Disc Carousel CD Player Changer 1 Bit DAC Black Home Stereo",
-      "price": "$65",
-      "location": "Ships to you",
-      "url": "https://www.facebook.com/marketplace/item/1698913008573382/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/938720782_1841249870416730_7213011895210154203_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=5DbVbfutDWIQ7kNvwHJ7WtG&_nc_oc=AdpLxnM52wxzD0tXlj-XZLyIg7NmsaSiYS-m18VcTICSR_7Jgu-Orl61jsPory4lfAU&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=VPLxhZb97rXHhbdyQyuypA&_nc_ss=7b3a8&oh=00_AQZ3q-o-YQc60rseQhcXRG-7ZKY-XDbIwpL2o8eHZA1qXg&oe=6B38E36D",
-      "query": "television",
-      "first_seen": "2026-12-22T03:13:33.481128+00:00",
-      "last_seen": "2026-12-29T03:12:13.413414+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -2932,20 +2736,6 @@
       "category": "crt_tvs",
       "previous_price": "$120",
       "price_changed_at": "2026-12-24T03:11:50.596991+00:00"
-    },
-    {
-      "listing_id": "979709517992312",
-      "title": "Harmony elite remote",
-      "price": "$70",
-      "location": "Skiatook, OK",
-      "url": "https://www.facebook.com/marketplace/item/979709517992312/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/863595040_1110772475285047_7977578095165119077_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=h2QP2kVDvqMQ7kNvwHMAL2v&_nc_oc=AdqbpJNVetN7Of5RCHdLCHaRepMxqPAGS35_7vOpotz4ralV0rCH8yXl94VoMvapMt0&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=_1TjBJh-XOpbwe4ZDI_23w&_nc_ss=7b3a8&oh=00_AQYiyyugKGmk-NtdiEth7ToB1UasG6ldEteElTC9YNg0Jg&oe=6B38FE09",
-      "query": "RCA TV",
-      "first_seen": "2026-12-19T15:15:29.481666+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
     },
     {
       "listing_id": "29595413316806128",
@@ -3354,20 +3144,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "2611963672610655",
-      "title": "Blue ray player",
-      "price": "$5",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2611963672610655/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935261233_1137799822200388_9187744534817280007_n.jpg?stp=c0.152.261.261a_dst-jpg_p261x260_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=hAFCagkUoicQ7kNvwEC_cUd&_nc_oc=AdoEtBxXLUtaZr_QgnA82UfdBEKV2QQy5zD324B-SU-3O1MlN8hlc-SJwwGRtqcmT34&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=-lEkYWY1rvm7As2FL5a9BA&_nc_ss=7b3a8&oh=00_AQZOYGRHAqwAaNDBvIn1IBRpak_AQ3SwbLgyEce4OLR2yA&oe=6B3903A9",
-      "query": "box TV",
-      "first_seen": "2026-12-12T15:00:45.025136+00:00",
-      "last_seen": "2026-12-29T03:11:53.182538+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1796504858126437",
       "title": "Sony Trinitron WEGA 27\u201d CRT TV \u2013 Retro Gaming \u2013 KV-27FS13",
       "price": "$150",
@@ -3380,20 +3156,6 @@
       "category": "crt_tvs",
       "previous_price": "$250",
       "price_changed_at": "2026-12-26T15:01:06.477188+00:00"
-    },
-    {
-      "listing_id": "1834162107854184",
-      "title": "VINTAGE  1979 Kenner Star Wars Electronic Battle Command Game working",
-      "price": "$50",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1834162107854184/",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/934340416_1152499907477522_3879735781350767624_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Md7k5WFet1kQ7kNvwGKl4oT&_nc_oc=AdrfJWs4YkAJ-h6wxrddeOu0R6Sag-ATJUHQL9QdbWSlYQSuPmHXyXew1NK-gDoGbdY&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=wIPehfBjVMqnAMCj2ITUng&_nc_ss=7b3a8&oh=00_AQY9Ty6R3PA7ZPK5Ai7KqdecMUovtavy58vL7cakJMk4LA&oe=6B38F59C",
-      "query": "vintage TV",
-      "first_seen": "2026-12-12T03:04:06.436823+00:00",
-      "last_seen": "2026-12-29T03:10:51.661424+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
     },
     {
       "listing_id": "1419809306905008",
@@ -3545,20 +3307,6 @@
       "query": "box TV",
       "first_seen": "2026-12-10T03:09:43.093596+00:00",
       "last_seen": "2026-12-29T03:11:53.182538+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1166253169191687",
-      "title": "Nintendo 3DS One Piece (sealed new)",
-      "price": "$160",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1166253169191687/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/937226987_2362346404564523_2952524729028092297_n.jpg?stp=c0.31.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=6-GW4Dw8UB0Q7kNvwEr6QbX&_nc_oc=AdoEWuNjK-CKOxG2xBOJv8DycDcmGo_Me64arSDfUKs9OuBCCUOd7TqM6bRZxAYtr5g&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=tu2pJg7ZApyBrUVOtGQ84w&_nc_ss=7b3a8&oh=00_AQZ2C4XU5L9T94b0fi5WTnh1RzR_M1q-8VcqgNfEsxd8qg&oe=6B3908BF",
-      "query": "RCA TV",
-      "first_seen": "2026-12-10T03:00:30.507300+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -3858,20 +3606,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "1188375077211698",
-      "title": "Ps2 game lot",
-      "price": "$90",
-      "location": "Owasso, OK",
-      "url": "https://www.facebook.com/marketplace/item/1188375077211698/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/927930235_1685733620008646_8561914062421946283_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=s1QUoyJUe8sQ7kNvwEFl3mo&_nc_oc=AdqjL2xR2EqiejOLRfbu83xWCM4LPyzshV-qMIy66VNUUUrH-Wg8o_amKQDz4LuPit0&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=ltePG4Kkwp4ffpyKadddJw&_nc_ss=7b3a8&oh=00_AQYtpCEViwqdVemFu9-y4OQeuwpdXRdIHWV5hlxKS6lOEw&oe=6B38E234",
-      "query": "retro TV",
-      "first_seen": "2026-12-04T03:08:38.402809+00:00",
-      "last_seen": "2026-12-29T03:11:32.979837+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$100",
-      "price_changed_at": "2026-12-29T03:11:32.979837+00:00"
-    },
-    {
       "listing_id": "1211921091167951",
       "title": "Emerson EWL20S5 20\" LCD TV",
       "price": "$35",
@@ -3998,20 +3732,6 @@
       "price_changed_at": "2026-12-26T15:10:03.044753+00:00"
     },
     {
-      "listing_id": "1180050054363133",
-      "title": "Ninja Gaiden 2",
-      "price": "$15",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1180050054363133/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/915631272_1805473698252935_2045257720073542424_n.jpg?stp=c0.42.261.261a_dst-jpg_p261x260_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=uKY5VgyZwXoQ7kNvwHmAT7l&_nc_oc=AdojZNtY4ql2KY4ZOjqrHx_0IfEBWio9fZgcJbGoHuxTuht8sqdd6oKM33VHSUSwOwA&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=XMyGH--ju3lJ-LZywGTmOQ&_nc_ss=7b3a8&oh=00_AQYvY1DGboQ5SJ--J3siuaswmYJ8Pp323-zxDUR3Gv5QBg&oe=6B38F0E0",
-      "query": "retro TV",
-      "first_seen": "2026-11-28T15:01:27.002141+00:00",
-      "last_seen": "2026-12-29T03:11:32.979837+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1867948477726963",
       "title": "SHARP AQUOS Quattron 3D 70\u201d TV",
       "price": "$350",
@@ -4035,34 +3755,6 @@
       "query": "retro TV",
       "first_seen": "2026-11-25T15:13:03.091424+00:00",
       "last_seen": "2026-12-29T03:11:32.979837+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
-      "listing_id": "1403356621369001",
-      "title": "Electronics Component Bundle \u2013 5 Resistor, LED & Capacitor Kits",
-      "price": "$16",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1403356621369001/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/879550773_2934758016905019_2252049710274293196_n.jpg?stp=c0.152.1586.1586a_dst-jpg_tt6&cstp=mx1586x1586&ctp=s261x260&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=454cf4&_nc_ohc=O7XVmEViLQkQ7kNvwH-C2UA&_nc_oc=Adoqbj5NQFaZZ2R-y9yy-ukJ8tCo6wmDU5VtvhwH-rbk7Si9-gNo8Aa9zHgg4ST6Ook&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&_nc_gid=rkP3Wo_UIm06O12VeOoUcw&_nc_ss=7b3a8&oh=00_AQbpo6fUduSa4cl32Ob1Mp9YaixUQy2QBW1LJtMo5zemjw&oe=6B390ADD",
-      "query": "Sony TV",
-      "first_seen": "2026-11-24T03:13:07.901610+00:00",
-      "last_seen": "2026-12-29T03:12:53.980029+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$18",
-      "price_changed_at": "2026-12-23T15:03:31.081265+00:00"
-    },
-    {
-      "listing_id": "2017730845811384",
-      "title": "Vintage Sony MDR-V600 headphones",
-      "price": "$30",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2017730845811384/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/917053010_2284585242464703_2051202094669096773_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=UvAhuV85rOcQ7kNvwGXUcGe&_nc_oc=Adr4o6VX2WnaW51SF-uLUrtiZc5GyqWWmP7FVdyzty0cxuvMUFLMDWJ8QAMloouGX-s&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=7Kb0RgI3mIm4_XQLKoz--Q&_nc_ss=7b3a8&oh=00_AQYcuF0lYA2NTxOEjIKZ5OuAxTKMQvVkD4zDMUmgxRpuOg&oe=6B390D47",
-      "query": "Sony Trinitron",
-      "first_seen": "2026-11-24T03:12:07.081984+00:00",
-      "last_seen": "2026-12-29T03:12:33.672842+00:00",
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
@@ -4432,20 +4124,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "2136412866988103",
-      "title": "Crazy Taxi Framed Print Ad",
-      "price": "$20",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/2136412866988103/",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/865227516_1052786531110210_981453951382211339_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=jmr4jzb8gt4Q7kNvwEWZ5Se&_nc_oc=Adqdw1TBvR9BP-MB257Ah4X9VbVnEJblcTlpAM-0gYyvc6fDTGDCIv05oIVd2bkAsBc&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=SoOm17V5NCJ9pnDIFEEiPg&_nc_ss=7b3a8&oh=00_AQa76v0a6yppyiuEa7u0nABWJMBCWxYXYcaV8g197LTBpA&oe=6B391220",
-      "query": "vintage TV",
-      "first_seen": "2026-11-11T03:06:11.142145+00:00",
-      "last_seen": "2026-12-29T03:10:51.661424+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "30316490671273351",
       "title": "Panasonic PT-47X54J Rear Projection TV",
       "price": "$40",
@@ -4486,48 +4164,6 @@
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
-    },
-    {
-      "listing_id": "1097850626202307",
-      "title": "Sony 480GB CFexpress Type A TOUGH Memory Card (CEA-G480T) - Tested, Works Perfectly",
-      "price": "$325",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1097850626202307/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/876600180_2730782274003782_8574985830113532974_n.jpg?stp=c0.101.261.261a_dst-jpg_p261x260_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=AynU0cxz9FoQ7kNvwHsvXrJ&_nc_oc=Adq9mna5l-IilwB6O1s2NK8cihePxoKvTWT4CqFPLRudUzs8u8FfivfyhrnArty09uo&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=_1TjBJh-XOpbwe4ZDI_23w&_nc_ss=7b3a8&oh=00_AQZqnMQrBqZ5R7-fMQiIuy7KZcOr8eoqI43Tumw3BtKlHA&oe=6B38F3C0",
-      "query": "RCA TV",
-      "first_seen": "2026-11-06T03:12:47.119691+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$350",
-      "price_changed_at": "2026-12-17T03:01:10.786257+00:00"
-    },
-    {
-      "listing_id": "1192164643374364",
-      "title": "NES game and manual lot",
-      "price": "$300",
-      "location": "Owasso, OK",
-      "url": "https://www.facebook.com/marketplace/item/1192164643374364/",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/885164342_1615530597269630_6951178809373493503_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=8bYEHP11H8YQ7kNvwH7ZIZZ&_nc_oc=AdpP3k6X38Cjq92K4zeF1PT87bi8WlZX3eK4nBia-1k0kUk3g5mwhH4UVcNCUy1Dyg8&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=tu2pJg7ZApyBrUVOtGQ84w&_nc_ss=7b3a8&oh=00_AQaOSiQFIRZaJsy9v_7P5qRfow7QVQUYTJcLBT1ePG5FJw&oe=6B3910C2",
-      "query": "RCA TV",
-      "first_seen": "2026-11-06T03:09:42.275078+00:00",
-      "last_seen": "2026-12-29T03:14:35.551161+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$425",
-      "price_changed_at": "2026-12-03T03:02:32.538357+00:00"
-    },
-    {
-      "listing_id": "1019782527765218",
-      "title": "The Legend of Heroes: Trails from Zero Deluxe Edition - PlayStation 4",
-      "price": "$42",
-      "location": "Tulsa, OK",
-      "url": "https://www.facebook.com/marketplace/item/1019782527765218/",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/813282857_1121002790382239_3305002508631198726_n.jpg?stp=c0.43.261.261a_dst-jpg_p261x260_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=BbISE02C6eoQ7kNvwEnhYwg&_nc_oc=Adosxkq-MGcKoyy-pE96Ck8daQD8-V6sycqhWYQPoa0W7cVIvm4d7qf18A5eo72YGc8&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=QP9R9snN5ZEeRjeE-gX-aA&_nc_ss=7b3a8&oh=00_AQaNq63jSdkkFZ9_lmUhtphBYhezfqaRwmMuL96pLJAyEg&oe=6B38FCE5",
-      "query": "television",
-      "first_seen": "2026-11-06T03:09:01.408186+00:00",
-      "last_seen": "2026-12-29T03:12:13.413414+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$44",
-      "price_changed_at": "2026-12-29T03:12:13.413414+00:00"
     },
     {
       "listing_id": "1579604826917477",
@@ -5132,20 +4768,6 @@
       "price_changed_at": ""
     },
     {
-      "listing_id": "2271279846981558",
-      "title": "Denon dvd-1730 player with remote",
-      "price": "$60",
-      "location": "Claremore, OK",
-      "url": "https://www.facebook.com/marketplace/item/2271279846981558/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/844231135_1438524078371549_3197257051640870238_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=D3_x0p7uAfAQ7kNvwFhM3rc&_nc_oc=AdpGopmAXpvgE5z7t-A72iSiXtbw_1MT2UqFbbdPg-j2Cum17_CRPO43PLvp3MVKQsg&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=QYLdHG6d2veVGg2redlLmw&_nc_ss=7b3a8&oh=00_AQaj5FScLiemTvxlwB_mtrdGgc5x373C_2ZjQ30Snvvhtg&oe=6B390A5E",
-      "query": "Toshiba TV",
-      "first_seen": "2026-10-10T02:01:08.714747+00:00",
-      "last_seen": "2026-12-29T03:13:34.793577+00:00",
-      "category": "crt_tvs",
-      "previous_price": "",
-      "price_changed_at": ""
-    },
-    {
       "listing_id": "1638520967706729",
       "title": "UBP-X800M2 Sony 4k UHD PLAYER",
       "price": "$400",
@@ -5340,20 +4962,6 @@
       "category": "crt_tvs",
       "previous_price": "",
       "price_changed_at": ""
-    },
-    {
-      "listing_id": "1440946611297221",
-      "title": "Vintage Computer",
-      "price": "$60",
-      "location": "Collinsville, OK",
-      "url": "https://www.facebook.com/marketplace/item/1440946611297221/",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/833345910_1458974979384184_7675063507256475409_n.jpg?stp=c43.0.260.260a_dst-jpg_p261x260_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=92e707&_nc_ohc=Tm-v2SCEpKQQ7kNvwH52Lue&_nc_oc=AdpBIGOe7850xS_jEHdbxlqBR-iCnsL-FTN0KerImdHwgTXr01MroIkGu4kSzH_4dX0&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=SoOm17V5NCJ9pnDIFEEiPg&_nc_ss=7b3a8&oh=00_AQbnWArhId5iDF9XOO75tv9k08i90eidpu335LWYmuqWgQ&oe=6B38EA95",
-      "query": "vintage TV",
-      "first_seen": "2026-10-05T15:42:48.946996+00:00",
-      "last_seen": "2026-12-29T03:10:51.661424+00:00",
-      "category": "crt_tvs",
-      "previous_price": "$100",
-      "price_changed_at": "2026-12-10T15:00:24.618379+00:00"
     },
     {
       "listing_id": "1368835675434862",
